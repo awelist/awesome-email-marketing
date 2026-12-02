@@ -54,6 +54,7 @@
 - **[Moosend](https://moosend.com/)** - A platform for automation and personalization in email campaigns.
 - **[Mailgun](https://www.mailgun.com/)** - An email API service with automation capabilities.
 - **[Omnisend](https://www.omnisend.com/)** - Automation tools designed for e-commerce marketing.
+- **[Elma](https://elma.sh/)** - Transactional email, campaigns and event-triggered automations on one contact graph, with a free monthly tier.
 
 ## Analytics and Tracking
 
