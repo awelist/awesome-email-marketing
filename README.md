@@ -30,6 +30,7 @@
 - **[What is Email Marketing?](https://en.wikipedia.org/wiki/Email_marketing)** - An overview of email marketing and its significance.
 - **[HubSpot Email Marketing Blog](https://blog.hubspot.com/marketing/email-marketing)** - Articles and tips for mastering email marketing.
 - **[Email Marketing Benchmarks](https://www.campaignmonitor.com/resources/guides/email-marketing-benchmarks/)** - Industry benchmarks for email performance.
+- [IMBA Wallet CPA Affiliate Program](https://cpa.imbawallet.com/) - Direct advertiser newsletter monetization offering 40% Lifetime Revenue Share across virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with S2S postbacks and $50 min USDT TRC-20 payouts.
 
 ## Email Marketing Platforms
 
