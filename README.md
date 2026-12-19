@@ -70,6 +70,7 @@
 - **[Mail Tester](https://www.mail-tester.com/)** - A free tool for testing email deliverability and spam score.
 - **[Postmark](https://postmarkapp.com/)** - An email service focused on transactional email and deliverability.
 - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
+- **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
 
 ## Best Practices and Guides
 
