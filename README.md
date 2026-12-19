@@ -54,6 +54,7 @@
 - **[Moosend](https://moosend.com/)** - A platform for automation and personalization in email campaigns.
 - **[Mailgun](https://www.mailgun.com/)** - An email API service with automation capabilities.
 - **[Omnisend](https://www.omnisend.com/)** - Automation tools designed for e-commerce marketing.
+- **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for inbox response, lead qualification, booking, and CRM workflow automation with human oversight.
 
 ## Analytics and Tracking
 
