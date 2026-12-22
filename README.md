@@ -12,6 +12,7 @@
 
 ## Contents
 
+- [EmailMarketingSoftware.ai](https://emailmarketingsoftware.ai) - Independent comparison directory of email marketing platforms covering deliverability, automation, and pricing.
 - [General Resources](#general-resources)
 - [Email Marketing Platforms](#email-marketing-platforms)
 - [Email Design Tools](#email-design-tools)
