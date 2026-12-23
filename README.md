@@ -51,6 +51,7 @@
 
 - **[ActiveCampaign](https://www.activecampaign.com/)** - A platform for email marketing, automation, and CRM.
 - **[Drip](https://www.drip.com/)** - Automation-focused email marketing for e-commerce.
+- **[Lead Scorer](https://lead-scorer.com/)** - Drafts lead-specific B2B email sequences and sends approved campaigns through a connected mailbox on a schedule the user controls.
 - **[Moosend](https://moosend.com/)** - A platform for automation and personalization in email campaigns.
 - **[Mailgun](https://www.mailgun.com/)** - An email API service with automation capabilities.
 - **[Omnisend](https://www.omnisend.com/)** - Automation tools designed for e-commerce marketing.
