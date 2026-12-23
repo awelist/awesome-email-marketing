@@ -38,6 +38,7 @@
 - **[Sendinblue](https://www.sendinblue.com/)** - An all-in-one email marketing platform with CRM and SMS capabilities.
 - **[Klaviyo](https://www.klaviyo.com/)** - A platform for e-commerce email marketing with advanced segmentation.
 - **[Constant Contact](https://www.constantcontact.com/)** - A user-friendly platform for small businesses.
+- **[Autotouch AI](https://www.autotouch.ai/)** - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel email and LinkedIn sequences, Unified Inbox, and 2-way Attio/HubSpot CRM sync.
 
 ## Email Design Tools
 
