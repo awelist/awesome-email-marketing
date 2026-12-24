@@ -80,6 +80,7 @@
 - **[HubSpot Email Marketing Certification](https://academy.hubspot.com/courses/email-marketing)** - A free certification course covering email marketing essentials.
 - **[GDPR and Email Marketing Compliance](https://gdpr.eu/email-marketing/)** - Guidelines for GDPR-compliant email campaigns.
 - **[A/B Testing for Email Campaigns](https://www.optimizely.com/optimization-glossary/email-ab-testing/)** - A guide to testing subject lines, CTAs, and email design.
+- **[Klaviyo Flow Audit Checklist](https://khancopyx.com/resources/klaviyo-flow-audit-checklist)** - A free, printable 34-point checklist for auditing ecommerce email flows: triggers, filters, timing, out-of-date content, inbox basics and copy.
 
 ## Open-Source Tools
 
