@@ -72,6 +72,7 @@
 - **[Postmark](https://postmarkapp.com/)** - An email service focused on transactional email and deliverability.
 - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
 - **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
+- **[Scrapevia Email Typo and Format Checker](https://scrapevia.com/free-email-checker)** - Free browser tool that finds typos, bad formats, temporary and shared addresses, and duplicates in a pasted email list.
 
 ## Best Practices and Guides
 
