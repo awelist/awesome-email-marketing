@@ -46,6 +46,7 @@
 - **[Stripo](https://stripo.email/)** - An email design platform with HTML and drag-and-drop editors.
 - **[Chamaileon](https://chamaileon.io/)** - A collaborative email design tool for teams.
 - **[Postcards](https://designmodo.com/postcards/)** - A visual email template builder.
+- **[HtmlDrag](https://htmldrag.com/editors)** - A browser-based visual HTML and email editor with drag-and-drop editing, targeted AI block refinement, and 100+ free no-signup email and web utilities.
 
 ## Email Automation Tools
 
