@@ -73,6 +73,7 @@
 - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
 - **[email-validation.org](https://email-validation.org/)** - Email verification for single addresses and bulk lists before sending, with valid, invalid, catch-all, unknown and disposable results.
 - **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
+- **[Scrapevia Email Typo and Format Checker](https://scrapevia.com/free-email-checker)** - Free browser tool that finds typos, bad formats, temporary and shared addresses, and duplicates in a pasted email list.
 
 ## Best Practices and Guides
 
