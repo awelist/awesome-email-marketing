@@ -72,6 +72,7 @@
 - **[Postmark](https://postmarkapp.com/)** - An email service focused on transactional email and deliverability.
 - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
 - **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
+- **[Fig](https://fig.email/)** - Email verification by CSV or Excel upload, REST API, CLI or MCP server, checking each mailbox over SMTP without sending a message.
 
 ## Best Practices and Guides
 
