@@ -30,6 +30,7 @@
 - **[What is Email Marketing?](https://en.wikipedia.org/wiki/Email_marketing)** - An overview of email marketing and its significance.
 - **[HubSpot Email Marketing Blog](https://blog.hubspot.com/marketing/email-marketing)** - Articles and tips for mastering email marketing.
 - **[Email Marketing Benchmarks](https://www.campaignmonitor.com/resources/guides/email-marketing-benchmarks/)** - Industry benchmarks for email performance.
+- **[Email Marketing Pricing Data by Email Prices](https://github.com/velsa/email-marketing-pricing-data)** - Open CSV dataset of what 22 email marketing platforms charge at 500 to 150,000 contacts, with monthly price history since 2023 and a source link for each platform (CC BY 4.0). Built by the submitter.
 
 ## Email Marketing Platforms
 
