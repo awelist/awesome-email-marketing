@@ -73,6 +73,7 @@
 - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
 - **[email-validation.org](https://email-validation.org/)** - Email verification for single addresses and bulk lists before sending, with valid, invalid, catch-all, unknown and disposable results.
 - **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
+- **[Outreach2day](https://outreach2day.com/)** - Sets up SMTP mailboxes with SPF, DKIM and DMARC for cold email, warms them up and shows inbox placement per mailbox.
 
 ## Best Practices and Guides
 
