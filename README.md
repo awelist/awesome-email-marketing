@@ -22,6 +22,7 @@
 - [Open-Source Tools](#open-source-tools)
 - [Educational Resources](#educational-resources)
 - [Community and Forums](#community-and-forums)
+- [Datasets](#datasets)
 - [Contribute](#contribute)
 - [License](#license)
 
@@ -106,7 +107,10 @@
 - **[Email Geeks Slack](https://emailgeeks.io/)** - A Slack community for email marketers.
 - **[Stack Overflow: Email Development](https://stackoverflow.com/questions/tagged/email)** - A Q&A site for email design and development issues.
 
-## Contribute
+## Datasets
+
+- **[Email Marketing Pricing Data](https://github.com/saasstackreview/email-marketing-pricing-data)** - Open, CC BY 4.0 dataset of email-marketing pricing: 114 rows across 16 tools, with official-page check dates.
+ ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
 
