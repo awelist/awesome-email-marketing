@@ -89,6 +89,7 @@
 - **[Postal](https://github.com/postalhq/postal)** - An open-source mail server for large-scale email campaigns.
 - **[Mailtrain](https://mailtrain.org/)** - A self-hosted newsletter and email marketing platform.
 - **[Cuttlefish](https://github.com/mlandauer/cuttlefish)** - A self-hosted email service for transactional emails.
+- **[BD AI](https://github.com/Mine-FNL/clinchflow-launchpad)** - An open-source multi-tenant Next.js 16 and Supabase app for cold-email sequences that pause on reply, bounce or unsubscribe, plus public customer-onboarding checklists.
 
 ## Educational Resources
 
