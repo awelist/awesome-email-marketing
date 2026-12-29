@@ -69,6 +69,7 @@
 - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
 - **[email-validation.org](https://email-validation.org/)** - Email verification for single addresses and bulk lists before sending, with valid, invalid, catch-all, unknown and disposable results.
 - **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
+- **[VeriBulk](https://veribulk.com/)** - Bulk email verification with a REST API that labels each address valid, invalid, catch-all, disposable or unknown before you send, with one-time credit packs.
 
 ## Best Practices and Guides
 
