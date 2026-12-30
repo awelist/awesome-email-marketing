@@ -1,90 +1,91 @@
 doc "Awesome Email Marketing" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
   | > A curated list of tools, platforms, strategies, and resources for **email marketing**, covering email design, automation, analytics, deliverability, and best practices.
 
 toc = auto
   section "General Resources" {
-    | - **[What is Email Marketing?](https://en.wikipedia.org/wiki/Email_marketing)** - An overview of email marketing and its significance.
-    | - **[HubSpot Email Marketing Blog](https://blog.hubspot.com/marketing/email-marketing)** - Articles and tips for mastering email marketing.
-    | - **[Email Marketing Benchmarks](https://www.campaignmonitor.com/resources/guides/email-marketing-benchmarks/)** - Industry benchmarks for email performance.
+    | - [What is Email Marketing?](https://en.wikipedia.org/wiki/Email_marketing) — An overview of email marketing and its significance.
+    | - [HubSpot Email Marketing Blog](https://blog.hubspot.com/marketing/email-marketing) — Articles and tips for mastering email marketing.
+    | - [Email Marketing Benchmarks](https://www.campaignmonitor.com/resources/guides/email-marketing-benchmarks/) — Industry benchmarks for email performance.
   }
 
   section "Email Marketing Platforms" {
-    | - **[Mailchimp](https://mailchimp.com/)** - A popular platform for email marketing, automation, and audience management.
-    | - **[ConvertKit](https://convertkit.com/)** - A platform tailored for creators, offering automation and tagging features.
-    | - **[Sendinblue](https://www.sendinblue.com/)** - An all-in-one email marketing platform with CRM and SMS capabilities.
-    | - **[Klaviyo](https://www.klaviyo.com/)** - A platform for e-commerce email marketing with advanced segmentation.
-    | - **[Constant Contact](https://www.constantcontact.com/)** - A user-friendly platform for small businesses.
+    | - [Mailchimp](https://mailchimp.com/) — A popular platform for email marketing, automation, and audience management.
+    | - [ConvertKit](https://convertkit.com/) — A platform tailored for creators, offering automation and tagging features.
+    | - [Sendinblue](https://www.sendinblue.com/) — An all-in-one email marketing platform with CRM and SMS capabilities.
+    | - [Klaviyo](https://www.klaviyo.com/) — A platform for e-commerce email marketing with advanced segmentation.
+    | - [Constant Contact](https://www.constantcontact.com/) — A user-friendly platform for small businesses.
   }
 
   section "Email Design Tools" {
-    | - **[Litmus](https://www.litmus.com/)** - A tool for email design, testing, and analytics.
-    | - **[Bee Free](https://beefree.io/)** - A drag-and-drop email builder for creating responsive emails.
-    | - **[Stripo](https://stripo.email/)** - An email design platform with HTML and drag-and-drop editors.
-    | - **[Chamaileon](https://chamaileon.io/)** - A collaborative email design tool for teams.
-    | - **[Postcards](https://designmodo.com/postcards/)** - A visual email template builder.
+    | - [Litmus](https://www.litmus.com/) — A tool for email design, testing, and analytics.
+    | - [Bee Free](https://beefree.io/) — A drag-and-drop email builder for creating responsive emails.
+    | - [Stripo](https://stripo.email/) — An email design platform with HTML and drag-and-drop editors.
+    | - [Chamaileon](https://chamaileon.io/) — A collaborative email design tool for teams.
+    | - [Postcards](https://designmodo.com/postcards/) — A visual email template builder.
   }
 
   section "Email Automation Tools" {
-    | - **[ActiveCampaign](https://www.activecampaign.com/)** - A platform for email marketing, automation, and CRM.
-    | - **[Drip](https://www.drip.com/)** - Automation-focused email marketing for e-commerce.
-    | - **[Lead Scorer](https://lead-scorer.com/)** - Drafts lead-specific B2B email sequences and sends approved campaigns through a connected mailbox on a schedule the user controls.
-    | - **[Moosend](https://moosend.com/)** - A platform for automation and personalization in email campaigns.
-    | - **[Mailgun](https://www.mailgun.com/)** - An email API service with automation capabilities.
-    | - **[Omnisend](https://www.omnisend.com/)** - Automation tools designed for e-commerce marketing.
-    | - [FirstSales](https://firstsales.io/) - B2B cold email automation platform with lead discovery, email verification, AI-assisted personalization, multi-step sequences, follow-ups, mailbox warm-up, deliverability monitoring, and campaign analytics.
+    | - [ActiveCampaign](https://www.activecampaign.com/) — A platform for email marketing, automation, and CRM.
+    | - [Drip](https://www.drip.com/) — Automation-focused email marketing for e-commerce.
+    | - [Lead Scorer](https://lead-scorer.com/) — Drafts lead-specific B2B email sequences and sends approved campaigns through a connected mailbox on a schedule the user controls.
+    | - [Moosend](https://moosend.com/) — A platform for automation and personalization in email campaigns.
+    | - [Mailgun](https://www.mailgun.com/) — An email API service with automation capabilities.
+    | - [Omnisend](https://www.omnisend.com/) — Automation tools designed for e-commerce marketing.
+    | - [FirstSales](https://firstsales.io/) — B2B cold email automation platform with lead discovery, email verification, AI-assisted personalization, multi-step sequences, follow-ups, mailbox warm-up, deliverability monitoring, and campaign analytics.
   }
 
   section "Analytics and Tracking" {
-    | - **[Google Analytics for Email](https://support.google.com/analytics/answer/1033867?hl=en)** - Track email traffic using UTM parameters.
-    | - **[Mailtrack](https://mailtrack.io/)** - A simple tool for tracking email opens and clicks.
-    | - **[Yesware](https://www.yesware.com/)** - Email tracking and productivity tools for sales teams.
-    | - **[SparkPost](https://www.sparkpost.com/analytics/)** - Advanced email analytics and deliverability monitoring.
-    | - **[Campaign Monitor Analytics](https://www.campaignmonitor.com/analytics/)** - Built-in analytics for monitoring email campaign performance.
+    | - [Google Analytics for Email](https://support.google.com/analytics/answer/1033867?hl=en) — Track email traffic using UTM parameters.
+    | - [Mailtrack](https://mailtrack.io/) — A simple tool for tracking email opens and clicks.
+    | - [Yesware](https://www.yesware.com/) — Email tracking and productivity tools for sales teams.
+    | - [SparkPost](https://www.sparkpost.com/analytics/) — Advanced email analytics and deliverability monitoring.
+    | - [Campaign Monitor Analytics](https://www.campaignmonitor.com/analytics/) — Built-in analytics for monitoring email campaign performance.
   }
 
   section "Deliverability Tools" {
-    | - **[Sender Score](https://www.senderscore.org/)** - Check your sender reputation and deliverability performance.
-    | - **[MXToolBox](https://mxtoolbox.com/)** - Tools for diagnosing email deliverability issues.
-    | - **[Mail Tester](https://www.mail-tester.com/)** - A free tool for testing email deliverability and spam score.
-    | - **[Postmark](https://postmarkapp.com/)** - An email service focused on transactional email and deliverability.
-    | - **[GlockApps](https://glockapps.com/)** - Tools for testing inbox placement and email deliverability.
-    | - **[email-validation.org](https://email-validation.org/)** - Email verification for single addresses and bulk lists before sending, with valid, invalid, catch-all, unknown and disposable results.
-    | - **[ZeroBounce](https://www.zerobounce.net/)** - Email verification for cleaning lists before you send, in bulk or in real time through an API.
+    | - [Sender Score](https://www.senderscore.org/) — Check your sender reputation and deliverability performance.
+    | - [MXToolBox](https://mxtoolbox.com/) — Tools for diagnosing email deliverability issues.
+    | - [Mail Tester](https://www.mail-tester.com/) — A free tool for testing email deliverability and spam score.
+    | - [Postmark](https://postmarkapp.com/) — An email service focused on transactional email and deliverability.
+    | - [GlockApps](https://glockapps.com/) — Tools for testing inbox placement and email deliverability.
+    | - [email-validation.org](https://email-validation.org/) — Email verification for single addresses and bulk lists before sending, with valid, invalid, catch-all, unknown and disposable results.
+    | - [ZeroBounce](https://www.zerobounce.net/) — Email verification for cleaning lists before you send, in bulk or in real time through an API.
+    | - [StopBouncing](https://www.stopbouncing.com/) – Email verification service for individual addresses, bulk lists, and REST API integrations, with separate results for invalid, disposable, role-based, and unverifiable addresses.
   }
 
   section "Best Practices and Guides" {
-    | - **[Canva Email Marketing Tips](https://www.canva.com/learn/email-marketing/)** - Tips and strategies for effective email marketing.
-    | - **[Campaign Monitor Email Marketing Guide](https://www.campaignmonitor.com/resources/guides/)** - Comprehensive guides for building better campaigns.
-    | - **[HubSpot Email Marketing Certification](https://academy.hubspot.com/courses/email-marketing)** - A free certification course covering email marketing essentials.
-    | - **[GDPR and Email Marketing Compliance](https://gdpr.eu/email-marketing/)** - Guidelines for GDPR-compliant email campaigns.
-    | - **[A/B Testing for Email Campaigns](https://www.optimizely.com/optimization-glossary/email-ab-testing/)** - A guide to testing subject lines, CTAs, and email design.
+    | - [Canva Email Marketing Tips](https://www.canva.com/learn/email-marketing/) — Tips and strategies for effective email marketing.
+    | - [Campaign Monitor Email Marketing Guide](https://www.campaignmonitor.com/resources/guides/) — Comprehensive guides for building better campaigns.
+    | - [HubSpot Email Marketing Certification](https://academy.hubspot.com/courses/email-marketing) — A free certification course covering email marketing essentials.
+    | - [GDPR and Email Marketing Compliance](https://gdpr.eu/email-marketing/) — Guidelines for GDPR-compliant email campaigns.
+    | - [A/B Testing for Email Campaigns](https://www.optimizely.com/optimization-glossary/email-ab-testing/) — A guide to testing subject lines, CTAs, and email design.
   }
 
   section "Open-Source Tools" {
-    | - **[Mautic](https://www.mautic.org/)** - An open-source marketing automation tool with email marketing features.
-    | - **[Listmonk](https://listmonk.app/)** - A self-hosted email campaign manager and newsletter platform.
-    | - **[Postal](https://github.com/postalhq/postal)** - An open-source mail server for large-scale email campaigns.
-    | - **[Mailtrain](https://mailtrain.org/)** - A self-hosted newsletter and email marketing platform.
-    | - **[Cuttlefish](https://github.com/mlandauer/cuttlefish)** - A self-hosted email service for transactional emails.
+    | - [Mautic](https://www.mautic.org/) — An open-source marketing automation tool with email marketing features.
+    | - [Listmonk](https://listmonk.app/) — A self-hosted email campaign manager and newsletter platform.
+    | - [Postal](https://github.com/postalhq/postal) — An open-source mail server for large-scale email campaigns.
+    | - [Mailtrain](https://mailtrain.org/) — A self-hosted newsletter and email marketing platform.
+    | - [Cuttlefish](https://github.com/mlandauer/cuttlefish) — A self-hosted email service for transactional emails.
   }
 
   section "Educational Resources" {
-    | - **[Coursera: Email Marketing Essentials](https://www.coursera.org/learn/email-marketing-strategy)** - A course on email marketing strategies and tools.
-    | - **[Klaviyo Academy](https://www.klaviyo.com/academy)** - Free courses on using Klaviyo and improving email marketing.
-    | - **[Litmus Learning Center](https://www.litmus.com/academy/)** - Tutorials and resources for mastering email marketing.
-    | - **[YouTube Channels](https://www.youtube.com/)** - Channels like Neil Patel and HubSpot for email marketing tips.
-    | - **[Books on Email Marketing](https://www.goodreads.com/)** - Popular books like *Email Marketing Rules* by Chad S. White.
+    | - [Coursera: Email Marketing Essentials](https://www.coursera.org/learn/email-marketing-strategy) — A course on email marketing strategies and tools.
+    | - [Klaviyo Academy](https://www.klaviyo.com/academy) — Free courses on using Klaviyo and improving email marketing.
+    | - [Litmus Learning Center](https://www.litmus.com/academy/) — Tutorials and resources for mastering email marketing.
+    | - [YouTube Channels](https://www.youtube.com/) — Channels like Neil Patel and HubSpot for email marketing tips.
+    | - [Books on Email Marketing](https://www.goodreads.com/) — Popular books like *Email Marketing Rules* by Chad S. White.
   }
 
   section "Community and Forums" {
-    | - **[r/EmailMarketing](https://www.reddit.com/r/Emailmarketing/)** - A subreddit for discussing email marketing strategies and tools.
-    | - **[Litmus Community](https://community.litmus.com/)** - A forum for email marketers and designers.
-    | - **[Inbound.org](https://inbound.org/)** - A community for discussing inbound marketing, including email.
-    | - **[Email Geeks Slack](https://emailgeeks.io/)** - A Slack community for email marketers.
-    | - **[Stack Overflow: Email Development](https://stackoverflow.com/questions/tagged/email)** - A Q&A site for email design and development issues.
+    | - [r/EmailMarketing](https://www.reddit.com/r/Emailmarketing/) — A subreddit for discussing email marketing strategies and tools.
+    | - [Litmus Community](https://community.litmus.com/) — A forum for email marketers and designers.
+    | - [Inbound.org](https://inbound.org/) — A community for discussing inbound marketing, including email.
+    | - [Email Geeks Slack](https://emailgeeks.io/) — A Slack community for email marketers.
+    | - [Stack Overflow: Email Development](https://stackoverflow.com/questions/tagged/email) — A Q&A site for email design and development issues.
   }
 
   section "Contribute" {
