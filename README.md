@@ -51,6 +51,7 @@
 - **[Moosend](https://moosend.com/)** - A platform for automation and personalization in email campaigns.
 - **[Mailgun](https://www.mailgun.com/)** - An email API service with automation capabilities.
 - **[Omnisend](https://www.omnisend.com/)** - Automation tools designed for e-commerce marketing.
+- [FirstSales](https://firstsales.io/) - B2B cold email automation platform with lead discovery, email verification, AI-assisted personalization, multi-step sequences, follow-ups, mailbox warm-up, deliverability monitoring, and campaign analytics.
 
 ## Analytics and Tracking
 
