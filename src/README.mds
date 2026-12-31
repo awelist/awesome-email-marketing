@@ -54,6 +54,8 @@ toc = auto
     | - [email-validation.org](https://email-validation.org/) — Email verification for single addresses and bulk lists before sending, with valid, invalid, catch-all, unknown and disposable results.
     | - [ZeroBounce](https://www.zerobounce.net/) — Email verification for cleaning lists before you send, in bulk or in real time through an API.
     | - [StopBouncing](https://www.stopbouncing.com/) – Email verification service for individual addresses, bulk lists, and REST API integrations, with separate results for invalid, disposable, role-based, and unverifiable addresses.
+    | - [Postwacht](https://postwacht.de/en) – Email deliverability testing and monitoring service covering SPF, DKIM, DMARC, blocklists, spam-filter scoring, server configuration, and mailbox-provider requirements, with prioritized fixes, domain monitoring, DMARC reporting, and inbox placement tests.
+    | - [Email Domain Checker](https://www.bestemailmarketingtool.com/email-domain-checker/) – Free browser-based checker for SPF, DKIM, DMARC, and MX records, with DNS configuration guidance and separate authentication diagnostic tools.
   }
 
   section "Best Practices and Guides" {
